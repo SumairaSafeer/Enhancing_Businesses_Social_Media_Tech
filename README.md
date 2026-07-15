@@ -74,4 +74,11 @@ Enhancing_Businesses/
 └── Enhancing_Businesses.pdf
 
 
+## 👩‍🎓 Author
+
+**Sumaira Safeer**  
+Computer Engineer 
+COMSATS University Islamabad, Attock Campus  
+[LinkedIn](https://www.linkedin.com/in/sumaira-safeer-948804418/)
+
 ---
